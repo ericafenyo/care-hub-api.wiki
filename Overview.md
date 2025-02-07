@@ -1,6 +1,4 @@
-# Care Hub API documentation
-
-Welcome to the API for [Care Hub](https://github.com/ericafenyo/care-hub), a web application designed to improve patient care coordination.
+Welcome to the Rest API documentation for [Care Hub](https://github.com/ericafenyo/care-hub), a web application designed to improve patient care coordination.
 
 ### API URL
 
